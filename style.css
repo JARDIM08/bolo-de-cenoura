@@ -1,0 +1,96 @@
+/* Reset simples */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Paleta de cores: laranja, marrom, neutro */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #fff8f0; /* fundo neutro */
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* Cabeçalho */
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-family: 'Pacifico', cursive;
+    color: #e67e22; /* laranja */
+    font-size: 2.5rem;
+}
+
+/* Imagem */
+.imagem-receita {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.imagem-receita img {
+    max-width: 90%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Seções */
+section {
+    margin-bottom: 30px;
+    padding: 10px 20px;
+}
+
+/* Subtítulos */
+h2 {
+    font-family: 'Pacifico', cursive;
+    color: #d35400; /* laranja escuro */
+    margin-bottom: 15px;
+    font-size: 1.8rem;
+}
+
+/* Listas */
+ul, ol {
+    margin-left: 20px;
+}
+
+ul li, ol li {
+    margin-bottom: 10px;
+}
+
+/* Botão */
+button {
+    background-color: #6e2c00; /* marrom */
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+button:hover {
+    background-color: #8e4400;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 2rem;
+    }
+    
+    h2 {
+        font-size: 1.5rem;
+    }
+}
